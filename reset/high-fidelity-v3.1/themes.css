@@ -1,0 +1,263 @@
+/* Claude Desktop-inspired warm terracotta & parchment themes for 旅间 V3.1 */
+
+/* 1. Claude 暖陶橙（经典桌面版质感：暖宣纸底 + 炭黑字 + 陶土珊瑚橙） */
+html[data-theme="claude"] {
+  --paper: #faf9f5;
+  --white: #ffffff;
+  --ink: #141413;
+  --deep: #141413;
+  --green: #c96442;
+  --soft: #f0eee6;
+  --line: #e5e2d9;
+  --lime: #d97757;
+  --muted: #6b6963;
+}
+html[data-theme="claude"] .top { border-bottom-color: #e8e5dc; }
+html[data-theme="claude"] .brand span,
+html[data-theme="claude"] .spark { background: #d97757; color: #ffffff; }
+html[data-theme="claude"] .primary { background: #c96442; color: #ffffff; }
+html[data-theme="claude"] .primary:hover { background: #b55536; }
+html[data-theme="claude"] .ghost { border-color: #dcd8ce; background: #ffffff; color: #141413; }
+html[data-theme="claude"] .ghost:hover { background: #f0eee6; }
+html[data-theme="claude"] .home .launch .primary { background: #c96442; color: #ffffff; }
+html[data-theme="claude"] .home .launch .primary:hover { background: #b55536; }
+html[data-theme="claude"] .home .launch-links button { border-color: #cbc7bc; }
+html[data-theme="claude"] .state-pill { background: #f0eee6; color: #141413; }
+html[data-theme="claude"] .state-pill i { background: #d97757; outline: 1px solid #a84e31; }
+html[data-theme="claude"] .days button { background: #ffffff; border-color: #e5e2d9; }
+html[data-theme="claude"] .days button[aria-pressed="true"] { background: #c96442; border-color: #c96442; color: #ffffff; }
+html[data-theme="claude"] .days i { background: #fde6dc; }
+html[data-theme="claude"] .booking-strip { background: #f5efe6; border-color: #e4d5c1; color: #573b22; }
+html[data-theme="claude"] .companion,
+html[data-theme="claude"] .next-move { background: #f3f1ea; border-color: #e3dfd4; }
+html[data-theme="claude"] .companion small { color: #5e5c56; }
+html[data-theme="claude"] .stop-mark { background: #f3ebe6; color: #b55536; }
+html[data-theme="claude"] .stop-mark.fixed { background: #f0ebe1; color: #6e4e2e; }
+html[data-theme="claude"] .connection { background: #f3f1eb; }
+html[data-theme="claude"] .quiet-stop { background: #f3f1eb; border-top-color: #e5e2d9; }
+html[data-theme="claude"] .quiet-stop span { color: #8c4a32; }
+html[data-theme="claude"] .quiet-stop[data-block="meal"],
+html[data-theme="claude"] .quiet-stop[data-block="rest"] { background: #f6efe9; }
+html[data-theme="claude"] .quiet-stop[data-block="meal"] span,
+html[data-theme="claude"] .quiet-stop[data-block="rest"] span { color: #a84e31; }
+html[data-theme="claude"] .schedule-notice { background: #f5efe6; border-left-color: #d97757; }
+html[data-theme="claude"] .map-panel,
+html[data-theme="claude"] .map-empty { background: #f3f1eb; border-color: #e2dfd6; }
+html[data-theme="claude"] .map-top,
+html[data-theme="claude"] .map-footer { background: #ebe8e0; }
+html[data-theme="claude"] .map-field { background: linear-gradient(90deg,#b8b3a633 1px,transparent 1px) 0 0 / 30px 30px,linear-gradient(#b8b3a633 1px,transparent 1px) 0 0 / 30px 30px,#faf9f5; }
+html[data-theme="claude"] .pin { background: #d97757; border-color: #ffffff; }
+html[data-theme="claude"] .pin.picked { background: #141413; outline-color: #d97757; }
+html[data-theme="claude"] .map-legend button { background: #ffffff; border-color: #e2dfd6; }
+html[data-theme="claude"] .tabbar { background: #faf9f5; border-top-color: #e5e2d9; }
+html[data-theme="claude"] .tabbar button[aria-current="page"] { color: #c96442; background: #f3ebe4; }
+html[data-theme="claude"] #sheet { background: #faf9f5; border-color: #e2dfd6; }
+html[data-theme="claude"] #sheet::backdrop { background: #14141370; }
+html[data-theme="claude"] input:not([type="checkbox"]),
+html[data-theme="claude"] textarea,
+html[data-theme="claude"] select { background: #ffffff; border-color: #d6d3c9; }
+html[data-theme="claude"] .chips button { background: #ffffff; border-color: #dedbd2; }
+html[data-theme="claude"] .chips button[aria-pressed="true"] { background: #f7eae4; border-color: #d97757; color: #a84e31; }
+html[data-theme="claude"] .assistant-note,
+html[data-theme="claude"] .change-preview,
+html[data-theme="claude"] .patch-notes { background: #f3f1ea; border-left-color: #d97757; }
+html[data-theme="claude"] .journey-quote { background: #f3f1ea; border-left-color: #d97757; }
+html[data-theme="claude"] .resolved-budget b { background: #f0eee6; }
+html[data-theme="claude"] .budget-item select:has(option[value="unknown"]:checked) { border-color: #d97757; background: #f7eae4; }
+html[data-theme="claude"] .discovery-item .place-type { background: #f3ebe6; color: #b55536; }
+html[data-theme="claude"] .discovery-item .place-type[data-kind="咖啡"] { background: #f5efe6; color: #7a5228; }
+html[data-theme="claude"] .discovery-item .place-type[data-kind="展览"] { background: #efedf5; color: #524678; }
+html[data-theme="claude"] .discovery-item .place-type[data-kind="散步"] { background: #ebf2ed; color: #345c43; }
+html[data-theme="claude"] .journey .trip-banner { background: #262522; }
+html[data-theme="claude"] .journey .trip-banner.has-photo:after { background: linear-gradient(90deg,#141413eb,#14141366 58%,transparent); }
+html[data-theme="claude"] #toast { background: #141413; }
+html[data-theme="claude"] #toast button { color: #f09c7e; }
+
+/* 2. Claude 明朗珊瑚橙（在 Claude 底色上把橙色再提亮一档） */
+html[data-theme="claude-bright"] {
+  --paper: #fcfbf7;
+  --white: #ffffff;
+  --ink: #171614;
+  --deep: #171614;
+  --green: #e06b43;
+  --soft: #f5efe8;
+  --line: #e8e2d8;
+  --lime: #f28a57;
+  --muted: #69655e;
+}
+html[data-theme="claude-bright"] .top { border-bottom-color: #ebe6dd; }
+html[data-theme="claude-bright"] .brand span,
+html[data-theme="claude-bright"] .spark { background: #e06b43; color: #ffffff; }
+html[data-theme="claude-bright"] .primary { background: #e06b43; color: #ffffff; }
+html[data-theme="claude-bright"] .primary:hover { background: #ca5832; }
+html[data-theme="claude-bright"] .ghost { border-color: #ded8cd; background: #ffffff; color: #171614; }
+html[data-theme="claude-bright"] .ghost:hover { background: #f5efe8; }
+html[data-theme="claude-bright"] .home .launch .primary { background: #e06b43; color: #ffffff; }
+html[data-theme="claude-bright"] .home .launch .primary:hover { background: #ca5832; }
+html[data-theme="claude-bright"] .home .launch-links button { border-color: #cfc8bc; }
+html[data-theme="claude-bright"] .state-pill { background: #f5efe8; color: #171614; }
+html[data-theme="claude-bright"] .state-pill i { background: #e06b43; outline: 1px solid #b54722; }
+html[data-theme="claude-bright"] .days button { background: #ffffff; border-color: #e8e2d8; }
+html[data-theme="claude-bright"] .days button[aria-pressed="true"] { background: #e06b43; border-color: #e06b43; color: #ffffff; }
+html[data-theme="claude-bright"] .days i { background: #ffe4d6; }
+html[data-theme="claude-bright"] .booking-strip { background: #fdf0e6; border-color: #f2d2bc; color: #753917; }
+html[data-theme="claude-bright"] .companion,
+html[data-theme="claude-bright"] .next-move { background: #fbf1eb; border-color: #f0d7c7; }
+html[data-theme="claude-bright"] .companion small { color: #704b38; }
+html[data-theme="claude-bright"] .stop-mark { background: #fae7dc; color: #ca5832; }
+html[data-theme="claude-bright"] .stop-mark.fixed { background: #f5ece0; color: #785024; }
+html[data-theme="claude-bright"] .connection { background: #f6f2ec; }
+html[data-theme="claude-bright"] .quiet-stop { background: #f6f2eb; border-top-color: #e8e2d8; }
+html[data-theme="claude-bright"] .quiet-stop span { color: #a84e2d; }
+html[data-theme="claude-bright"] .quiet-stop[data-block="meal"],
+html[data-theme="claude-bright"] .quiet-stop[data-block="rest"] { background: #fcf1e8; }
+html[data-theme="claude-bright"] .quiet-stop[data-block="meal"] span,
+html[data-theme="claude-bright"] .quiet-stop[data-block="rest"] span { color: #c4542b; }
+html[data-theme="claude-bright"] .schedule-notice { background: #fdf0e6; border-left-color: #e06b43; }
+html[data-theme="claude-bright"] .map-panel,
+html[data-theme="claude-bright"] .map-empty { background: #f6f2eb; border-color: #e6dfd4; }
+html[data-theme="claude-bright"] .map-top,
+html[data-theme="claude-bright"] .map-footer { background: #efeae0; }
+html[data-theme="claude-bright"] .map-field { background: linear-gradient(90deg,#c9bfb033 1px,transparent 1px) 0 0 / 30px 30px,linear-gradient(#c9bfb033 1px,transparent 1px) 0 0 / 30px 30px,#fcfbf7; }
+html[data-theme="claude-bright"] .pin { background: #e06b43; border-color: #ffffff; }
+html[data-theme="claude-bright"] .pin.picked { background: #171614; outline-color: #e06b43; }
+html[data-theme="claude-bright"] .map-legend button { background: #ffffff; border-color: #e6dfd4; }
+html[data-theme="claude-bright"] .tabbar { background: #fcfbf7; border-top-color: #e8e2d8; }
+html[data-theme="claude-bright"] .tabbar button[aria-current="page"] { color: #e06b43; background: #faeae2; }
+html[data-theme="claude-bright"] #sheet { background: #fcfbf7; border-color: #e6dfd4; }
+html[data-theme="claude-bright"] #sheet::backdrop { background: #17161470; }
+html[data-theme="claude-bright"] input:not([type="checkbox"]),
+html[data-theme="claude-bright"] textarea,
+html[data-theme="claude-bright"] select { background: #ffffff; border-color: #dbd4c8; }
+html[data-theme="claude-bright"] .chips button { background: #ffffff; border-color: #e2dcd0; }
+html[data-theme="claude-bright"] .chips button[aria-pressed="true"] { background: #faeae2; border-color: #e06b43; color: #b54722; }
+html[data-theme="claude-bright"] .assistant-note,
+html[data-theme="claude-bright"] .change-preview,
+html[data-theme="claude-bright"] .patch-notes { background: #fbf1eb; border-left-color: #e06b43; }
+html[data-theme="claude-bright"] .journey-quote { background: #fbf1eb; border-left-color: #e06b43; }
+html[data-theme="claude-bright"] .resolved-budget b { background: #f5efe8; }
+html[data-theme="claude-bright"] .budget-item select:has(option[value="unknown"]:checked) { border-color: #e06b43; background: #fdf0e6; }
+html[data-theme="claude-bright"] .discovery-item .place-type { background: #fae7dc; color: #ca5832; }
+html[data-theme="claude-bright"] .discovery-item .place-type[data-kind="咖啡"] { background: #fdf0e6; color: #8c4d19; }
+html[data-theme="claude-bright"] .discovery-item .place-type[data-kind="展览"] { background: #f2effa; color: #5b4894; }
+html[data-theme="claude-bright"] .discovery-item .place-type[data-kind="散步"] { background: #ecf5ef; color: #2d6646; }
+html[data-theme="claude-bright"] .journey .trip-banner { background: #262421; }
+html[data-theme="claude-bright"] .journey .trip-banner.has-photo:after { background: linear-gradient(90deg,#171614eb,#17161466 58%,transparent); }
+html[data-theme="claude-bright"] #toast { background: #171614; }
+html[data-theme="claude-bright"] #toast button { color: #ffad8c; }
+
+/* 3. 阳光柑橘（保留高饱和亮橙对照） */
+html[data-theme="tangerine"] {
+  --paper: #fffdfb;
+  --white: #ffffff;
+  --ink: #241914;
+  --deep: #1a110d;
+  --green: #f26419;
+  --soft: #fff1e8;
+  --line: #f0dfd5;
+  --lime: #0ea5e9;
+  --muted: #6b584e;
+}
+html[data-theme="tangerine"] .top { border-bottom-color: #f2e2d8; }
+html[data-theme="tangerine"] .brand span,
+html[data-theme="tangerine"] .spark { background: #f26419; color: #ffffff; }
+html[data-theme="tangerine"] .primary { background: #f26419; color: #ffffff; }
+html[data-theme="tangerine"] .primary:hover { background: #d9520c; }
+html[data-theme="tangerine"] .ghost { border-color: #e6cfc2; background: #ffffff; }
+html[data-theme="tangerine"] .ghost:hover { background: #fff1e8; }
+html[data-theme="tangerine"] .home .launch .primary { background: #f26419; color: #ffffff; }
+html[data-theme="tangerine"] .home .launch-links button { border-color: #d6bcae; }
+html[data-theme="tangerine"] .state-pill i { background: #0ea5e9; outline: 1px solid #0369a1; }
+html[data-theme="tangerine"] .days button[aria-pressed="true"] { background: #f26419; border-color: #f26419; color: #ffffff; }
+html[data-theme="tangerine"] .days i { background: #38bdf8; }
+html[data-theme="tangerine"] .booking-strip { background: #eef9ff; border-color: #bae6fd; color: #075985; }
+html[data-theme="tangerine"] .companion,
+html[data-theme="tangerine"] .next-move { background: #fff1e8; border-color: #ffd5bd; }
+html[data-theme="tangerine"] .companion small { color: #8c3d14; }
+html[data-theme="tangerine"] .stop-mark { background: #ffe7d9; color: #d9520c; }
+html[data-theme="tangerine"] .stop-mark.fixed { background: #e0f2fe; color: #0369a1; }
+html[data-theme="tangerine"] .connection { background: #fdf4ee; }
+html[data-theme="tangerine"] .quiet-stop { background: #fff4ed; border-top-color: #f2dfd3; }
+html[data-theme="tangerine"] .quiet-stop span { color: #d9520c; }
+html[data-theme="tangerine"] .quiet-stop[data-block="meal"],
+html[data-theme="tangerine"] .quiet-stop[data-block="rest"] { background: #f2f9fd; }
+html[data-theme="tangerine"] .quiet-stop[data-block="meal"] span,
+html[data-theme="tangerine"] .quiet-stop[data-block="rest"] span { color: #0369a1; }
+html[data-theme="tangerine"] .schedule-notice { background: #fff1e8; border-left-color: #f26419; }
+html[data-theme="tangerine"] .map-panel,
+html[data-theme="tangerine"] .map-empty { background: #fff3eb; border-color: #f5d5c1; }
+html[data-theme="tangerine"] .map-top,
+html[data-theme="tangerine"] .map-footer { background: #fde9dc; }
+html[data-theme="tangerine"] .map-field { background: linear-gradient(90deg,#ed966830 1px,transparent 1px) 0 0 / 30px 30px,linear-gradient(#ed966830 1px,transparent 1px) 0 0 / 30px 30px,#fffaf6; }
+html[data-theme="tangerine"] .pin { background: #f26419; border-color: #ffffff; }
+html[data-theme="tangerine"] .pin.picked { background: #9c3804; outline-color: #f26419; }
+html[data-theme="tangerine"] .map-legend button { background: #ffffff; border-color: #f5d5c1; }
+html[data-theme="tangerine"] .tabbar { background: #ffffff; border-top-color: #f0dfd5; }
+html[data-theme="tangerine"] .tabbar button[aria-current="page"] { color: #f26419; background: #fff1e8; }
+html[data-theme="tangerine"] #sheet { background: #ffffff; border-color: #f0dfd5; }
+html[data-theme="tangerine"] #sheet::backdrop { background: #26140b78; }
+html[data-theme="tangerine"] input:not([type="checkbox"]),
+html[data-theme="tangerine"] textarea,
+html[data-theme="tangerine"] select { border-color: #e3cabd; }
+html[data-theme="tangerine"] .chips button[aria-pressed="true"] { background: #fff1e8; border-color: #f26419; color: #d9520c; }
+html[data-theme="tangerine"] .assistant-note,
+html[data-theme="tangerine"] .change-preview,
+html[data-theme="tangerine"] .patch-notes { background: #fff1e8; border-left-color: #f26419; }
+html[data-theme="tangerine"] .journey-quote { background: #fff1e8; border-left-color: #f26419; }
+html[data-theme="tangerine"] .resolved-budget b { background: #fff1e8; }
+html[data-theme="tangerine"] .budget-item select:has(option[value="unknown"]:checked) { border-color: #0ea5e9; background: #eef9ff; }
+html[data-theme="tangerine"] .discovery-item .place-type { background: #fff1e8; color: #d9520c; }
+html[data-theme="tangerine"] .discovery-item .place-type[data-kind="咖啡"] { background: #fff7e6; color: #b45309; }
+html[data-theme="tangerine"] .discovery-item .place-type[data-kind="展览"] { background: #eef9ff; color: #0369a1; }
+html[data-theme="tangerine"] .discovery-item .place-type[data-kind="散步"] { background: #ebfaf3; color: #0e7c54; }
+html[data-theme="tangerine"] .journey .trip-banner { background: #f26419; }
+html[data-theme="tangerine"] .journey .trip-banner.has-photo:after { background: linear-gradient(90deg,#2b1409e8,#2b140966 58%,transparent); }
+html[data-theme="tangerine"] #toast { background: #241914; }
+html[data-theme="tangerine"] #toast button { color: #7dd3fc; }
+
+/* Floating preview switcher pill */
+.theme-bar {
+  position: fixed;
+  right: 14px;
+  bottom: calc(68px + env(safe-area-inset-bottom));
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+  backdrop-filter: blur(10px);
+}
+.theme-bar button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 30px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 650;
+  color: #334155;
+  white-space: nowrap;
+}
+.theme-bar button[aria-pressed="true"] {
+  background: #141413;
+  color: #ffffff;
+}
+.theme-bar i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+@media (max-width: 680px) {
+  .theme-bar {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    bottom: calc(66px + env(safe-area-inset-bottom));
+  }
+}
